@@ -1221,6 +1221,14 @@ Tuff but sweet theme.
   <img src="./themes/screenshots/city-lights-yummygum.png" width="600" />
 </a>
 
+### [Clearsight by TMS Outsource](https://vscodethemes.com/e/tms-outsource.clearsight-theme)
+
+Dark, soft and light variants where every syntax color, comments included, passes WCAG AA contrast and stays distinct for colorblind developers.
+
+<a href="https://vscodethemes.com/e/tms-outsource.clearsight-theme">
+  <img src="./themes/screenshots/tms-outsource.clearsight-theme.png" width="600" />
+</a>
+
 ### [Cobalt2 Theme Official by Wes Bos](https://vscodethemes.com/e/wesbos.theme-cobalt2)
 
 🔥 Official theme by Wes Bos.
